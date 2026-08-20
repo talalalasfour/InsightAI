@@ -1,0 +1,6 @@
+Priority,Decision Area,Signal,Finding,Recommended Action
+1,Customer Growth,Predicted Customer Value,Top 10% of customers represent 54.27% of expected future value.,"Prioritize high-value customers for retention, personalized offers, and relationship management."
+2,Marketing,Purchase Propensity,Purchase propensity ROC-AUC is 0.7435.,Use purchase probabilities as a prioritization signal for targeted campaigns rather than as an absolute purchase guarantee.
+3,Product Risk,Anomaly Detection,214 products were flagged for multivariate anomaly review.,"Review flagged products for unusual cancellation, revenue, quantity, or transaction behavior."
+4,Revenue Protection,Confirmed Cancellations,Confirmed cancellation activity represents a material revenue-recovery opportunity.,Investigate products and customer behaviors associated with high cancellation value and frequency.
+5,Planning,Forecast Readiness,Forecast readiness is Low with only 12 complete monthly periods.,Do not productionize forecasting until additional historical periods become available.

@@ -1,0 +1,34 @@
+{
+    "customer_value_features": [
+        "HistoricalRevenue",
+        "HistoricalTransactions",
+        "HistoricalQuantity",
+        "HistoricalRecords",
+        "HistoricalRecency",
+        "HistoricalLifetime",
+        "HistoricalAvgOrderValue"
+    ],
+    "product_anomaly_features": [
+        "Revenue",
+        "Quantity",
+        "Transactions",
+        "UniqueCustomers",
+        "CancellationValue",
+        "CancellationValueRate_%"
+    ],
+    "purchase_model": {
+        "type": "RandomForestClassifier",
+        "roc_auc": 0.7435,
+        "quality": "Moderate"
+    },
+    "revenue_model": {
+        "type": "RandomForestRegressor",
+        "r2": 0.7232,
+        "mae_improvement_pct": 36.11,
+        "quality": "Strong"
+    },
+    "forecasting": {
+        "readiness": "Low",
+        "decision": "Do Not Productionize"
+    }
+}

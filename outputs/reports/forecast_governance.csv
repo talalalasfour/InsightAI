@@ -1,0 +1,2 @@
+Observed Periods,Complete Periods,Latest Period Complete,Forecast Readiness,Decision,Recommendation
+13,12,False,Low,Do Not Productionize,Historical coverage is insufficient for reliable production forecasting. Collect additional periods before deploying a forecasting model.
